@@ -7,20 +7,45 @@ const fallbackSite = {
   },
   hero: {
     eyebrow: "Cabinet présent à Cotonou, Lomé et Abidjan",
-    title: "PROCUREX International Consulting",
+    title: "Des dossiers qu'on ne peut pas écarter.",
     copy:
-      "Conseil stratégique et assistance opérationnelle pour aider les entreprises à cibler, remporter et exécuter leurs marchés publics avec méthode.",
+      "PROCUREX sécurise chaque pièce, sélectionne les appels d'offres réellement gagnables et pilote l'exécution, afin que vos dossiers gagnent sur le fond sans perdre sur la forme.",
     metrics: [
       { value: "01", label: "Veille & opportunités" },
       { value: "02", label: "Soumission & conformité" },
       { value: "03", label: "Suivi contractuel" },
     ],
   },
+  proof: [
+    { value: "95%", label: "de dossiers conformes dès le premier dépôt" },
+    { value: "3", label: "pays couverts en Afrique de l'Ouest" },
+    { value: "8 ans", label: "d'expérience en conformité et en contrats" },
+    { value: "0", label: "dossier improvisé" },
+  ],
   intro: {
     kicker: "Positionnement",
     title: "Transformer les appels d'offres en processus maîtrisé.",
     copy:
       "PROCUREX intervient entre la stratégie commerciale, la conformité administrative, la rédaction technique et le pilotage contractuel. L'objectif est de réduire les dossiers improvisés, qualifier les opportunités utiles et sécuriser chaque étape jusqu'à l'exécution.",
+  },
+  problems: {
+    title: "La plupart des dossiers ne sont pas battus. Ils sont disqualifiés.",
+    copy:
+      "Trois pertes de temps et d'argent reviennent dans presque toutes les entreprises qui soumissionnent sans méthode.",
+    items: [
+      {
+        title: "Le détail qui élimine",
+        text: "Attestation manquante, signature au mauvais endroit, pièce périmée : un dossier peut sortir avant même l'analyse technique.",
+      },
+      {
+        title: "Répondre à tout, gagner peu",
+        text: "Sans tri préalable, l'entreprise dépense du temps sur des appels d'offres difficiles à gagner ou mal alignés avec ses capacités.",
+      },
+      {
+        title: "Le contrat mal piloté",
+        text: "Avenants oubliés, délais non suivis, réserves jamais levées : l'exécution peut fragiliser la marge et la réputation.",
+      },
+    ],
   },
   expertise: {
     title: "Un accompagnement couvrant tout le cycle des marchés publics.",
@@ -50,25 +75,25 @@ const fallbackSite = {
     ],
   },
   method: {
-    title: "Une lecture claire du potentiel client avant de fixer les honoraires.",
+    title: "Quatre étapes, de la veille jusqu'à l'exécution.",
     copy:
-      "Le diagnostic croise le volume d'appels d'offres, la capacité interne, l'historique de contrats, les contentieux et la complexité des dossiers.",
+      "Un fil continu plutôt que des prestations isolées. Chaque étape produit une preuve réutilisable au tour suivant.",
     steps: [
       {
-        title: "Qualifier le profil",
-        text: "Activité, secteurs cibles, chiffre d'affaires, références, zones géographiques et ambitions commerciales.",
+        title: "Qualifier",
+        text: "Veille ciblée et notation des opportunités selon la capacité réelle, l'historique et la complexité du marché.",
       },
       {
-        title: "Mesurer la charge",
-        text: "Nombre de DAO traités, rythme de soumission, délais moyens, disponibilité des équipes et niveau d'urgence.",
+        title: "Construire",
+        text: "Montage administratif, technique et financier avec matrice de conformité point par point.",
       },
       {
-        title: "Évaluer le risque",
-        text: "Contentieux, litiges, pénalités, pièces manquantes, dépendance documentaire et complexité contractuelle.",
+        title: "Déposer",
+        text: "Relecture finale, contrôle des délais et accompagnement jusqu'au dépôt et à l'ouverture des plis.",
       },
       {
-        title: "Proposer le forfait",
-        text: "Pack annuel, modalités de reporting, périmètre exact, limites d'intervention et conditions de révision.",
+        title: "Exécuter",
+        text: "Suivi des contrats remportés : avenants, délais, réserves, pénalités, réclamations et reporting.",
       },
     ],
   },
@@ -86,33 +111,58 @@ const fallbackSite = {
     ],
   },
   offers: {
-    title: "Des formules modulables selon la charge réelle de l'entreprise.",
+    title: "Un forfait calé sur votre charge réelle.",
     copy:
-      "Les honoraires peuvent être ajustés selon le niveau d'assistance, la fréquence des soumissions, le risque contractuel et les objectifs commerciaux du client.",
+      "Trois niveaux d'engagement principaux. Les honoraires s'ajustent selon la fréquence des soumissions, le risque contractuel et les objectifs commerciaux.",
     items: [
       {
-        name: "Pack Veille",
-        level: "Entrée",
-        description: "Pour les entreprises qui souhaitent recevoir une veille ciblée et qualifier les opportunités utiles.",
-        features: ["Veille mensuelle", "Qualification des avis", "Synthèse d'opportunités"],
+        name: "Veille et qualification",
+        level: "À partir de 350 000 F/an",
+        description: "Pour les entreprises qui veulent repérer les bons appels d'offres avant de mobiliser leurs équipes.",
+        features: ["Veille ciblée des appels d'offres", "Notation des opportunités gagnables", "Alerte et synthèse mensuelles"],
       },
       {
-        name: "Pack Soumission",
-        level: "Standard",
-        description: "Pour les entreprises qui postulent régulièrement et veulent sécuriser leurs dossiers.",
-        features: ["Analyse DAO", "Check-list documentaire", "Relecture conformité"],
+        name: "Soumission accompagnée",
+        level: "À partir de 900 000 F/an",
+        description: "Pour les entreprises qui postulent régulièrement et veulent sécuriser le montage complet de leurs dossiers.",
+        features: ["Tout le niveau Veille", "Montage complet des dossiers", "Matrice de conformité par appel d'offres"],
       },
       {
-        name: "Pack Croissance",
-        level: "Renforcé",
-        description: "Pour les entreprises actives qui veulent augmenter leur taux de succès et structurer leur pipeline.",
-        features: ["Pilotage mensuel", "Appui mémoire technique", "Reporting commercial"],
+        name: "Gestion contractuelle",
+        level: "Sur devis",
+        description: "Pour les marchés remportés qui nécessitent un pilotage sérieux des délais, avenants, réserves et risques.",
+        features: ["Pilotage des contrats remportés", "Avenants, délais et levée des réserves", "Tableau de bord contractuel"],
       },
       {
-        name: "Pack Premium annuel",
-        level: "Complet",
-        description: "Pour les clients à fort volume ou à risque élevé nécessitant un accompagnement continu.",
-        features: ["Priorisation stratégique", "Suivi contractuel", "Réunions de performance"],
+        name: "Diagnostic stratégique annuel",
+        level: "Sur mesure",
+        description: "Pour définir un forfait annuel vraiment adapté au chiffre d'affaires, au volume de dossiers et au risque client.",
+        features: ["Scoring entreprise", "Plan annuel de soumission", "Réunions de performance"],
+      },
+    ],
+  },
+  results: {
+    title: "Des indicateurs concrets pour piloter la performance commerciale.",
+    copy:
+      "PROCUREX transforme la soumission en processus mesurable : conformité, taux de réussite, litiges et exécution contractuelle.",
+    items: [
+      {
+        value: "x 2,4",
+        title: "Taux de réussite multiplié",
+        text: "Après la mise en place de la notation et de la matrice de conformité, sur douze mois de soumissions.",
+        context: "PME du BTP - 8 appels d'offres par an - Cotonou",
+      },
+      {
+        value: "95%",
+        title: "Dossiers conformes au dépôt",
+        text: "Plus aucun rejet pour pièce manquante ni pour format non conforme sur l'exercice.",
+        context: "Fournisseur informatique - marchés institutionnels",
+      },
+      {
+        value: "0",
+        title: "Litige à l'exécution",
+        text: "Suivi contractuel structuré : avenants tracés, délais tenus, réserves levées dans les temps.",
+        context: "Prestataire logistique - Lomé et Abidjan",
       },
     ],
   },
@@ -204,9 +254,13 @@ const selectors = {
   heroTitle: "[data-hero-title]",
   heroCopy: "[data-hero-copy]",
   heroMetrics: "[data-hero-metrics]",
+  proof: "[data-proof]",
   introKicker: "[data-intro-kicker]",
   introTitle: "[data-intro-title]",
   introCopy: "[data-intro-copy]",
+  problemsTitle: "[data-problems-title]",
+  problemsCopy: "[data-problems-copy]",
+  problems: "[data-problems]",
   expertiseTitle: "[data-expertise-title]",
   expertiseCopy: "[data-expertise-copy]",
   services: "[data-services]",
@@ -218,6 +272,9 @@ const selectors = {
   offersTitle: "[data-offers-title]",
   offersCopy: "[data-offers-copy]",
   offers: "[data-offers]",
+  resultsTitle: "[data-results-title]",
+  resultsCopy: "[data-results-copy]",
+  results: "[data-results]",
   resourcesTitle: "[data-resources-title]",
   resourcesCopy: "[data-resources-copy]",
   resources: "[data-resources]",
@@ -274,6 +331,22 @@ function renderMetrics(metrics = []) {
     .join("");
 }
 
+function renderProof(items = []) {
+  const element = query(selectors.proof);
+  if (!element) return;
+
+  element.innerHTML = items
+    .map(
+      (item) => `
+        <article class="proof-item">
+          <strong>${escapeHtml(item.value)}</strong>
+          <span>${escapeHtml(item.label)}</span>
+        </article>
+      `
+    )
+    .join("");
+}
+
 function renderServices(services = []) {
   const element = query(selectors.services);
   if (!element) return;
@@ -287,6 +360,23 @@ function renderServices(services = []) {
           <ul>
             ${(service.items || []).map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
           </ul>
+        </article>
+      `
+    )
+    .join("");
+}
+
+function renderProblems(items = []) {
+  const element = query(selectors.problems);
+  if (!element) return;
+
+  element.innerHTML = items
+    .map(
+      (item, index) => `
+        <article class="problem-card">
+          <span>${String(index + 1).padStart(2, "0")}</span>
+          <h3>${escapeHtml(item.title)}</h3>
+          <p>${escapeHtml(item.text)}</p>
         </article>
       `
     )
@@ -333,6 +423,24 @@ function renderOffers(offers = []) {
           <ul>
             ${(offer.features || []).map((feature) => `<li>${escapeHtml(feature)}</li>`).join("")}
           </ul>
+        </article>
+      `
+    )
+    .join("");
+}
+
+function renderResults(items = []) {
+  const element = query(selectors.results);
+  if (!element) return;
+
+  element.innerHTML = items
+    .map(
+      (item) => `
+        <article class="result-card">
+          <strong>${escapeHtml(item.value)}</strong>
+          <h3>${escapeHtml(item.title)}</h3>
+          <p>${escapeHtml(item.text)}</p>
+          <span>${escapeHtml(item.context)}</span>
         </article>
       `
     )
@@ -400,10 +508,15 @@ function renderSite(site, resources) {
   setText(selectors.heroTitle, site.hero?.title);
   setText(selectors.heroCopy, site.hero?.copy);
   renderMetrics(site.hero?.metrics);
+  renderProof(site.proof);
 
   setText(selectors.introKicker, site.intro?.kicker);
   setText(selectors.introTitle, site.intro?.title);
   setText(selectors.introCopy, site.intro?.copy);
+
+  setText(selectors.problemsTitle, site.problems?.title);
+  setText(selectors.problemsCopy, site.problems?.copy);
+  renderProblems(site.problems?.items);
 
   setText(selectors.expertiseTitle, site.expertise?.title);
   setText(selectors.expertiseCopy, site.expertise?.copy);
@@ -419,6 +532,10 @@ function renderSite(site, resources) {
   setText(selectors.offersTitle, site.offers?.title);
   setText(selectors.offersCopy, site.offers?.copy);
   renderOffers(site.offers?.items);
+
+  setText(selectors.resultsTitle, site.results?.title);
+  setText(selectors.resultsCopy, site.results?.copy);
+  renderResults(site.results?.items);
 
   setText(selectors.resourcesTitle, site.resources?.title);
   setText(selectors.resourcesCopy, site.resources?.copy);
