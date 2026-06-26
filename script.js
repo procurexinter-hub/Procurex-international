@@ -17,10 +17,10 @@ const fallbackSite = {
     ],
   },
   proof: [
-    { value: "95%", label: "de dossiers conformes dès le premier dépôt" },
-    { value: "3", label: "pays couverts en Afrique de l'Ouest" },
-    { value: "8 ans", label: "d'expérience en conformité et en contrats" },
-    { value: "0", label: "dossier improvisé" },
+    { value: "+15 ans", label: "d'expertise cumulée des experts mobilisés" },
+    { value: "3", label: "villes d'intervention : Cotonou, Lomé, Abidjan" },
+    { value: "5 M", label: "F CFA minimum pour un forfait annuel" },
+    { value: "100%", label: "approche orientée conformité et suivi contractuel" },
   ],
   intro: {
     kicker: "Positionnement",
@@ -111,21 +111,21 @@ const fallbackSite = {
     ],
   },
   offers: {
-    title: "Un forfait calé sur votre charge réelle.",
+    title: "Des forfaits annuels à partir de 5 000 000 F CFA.",
     copy:
-      "Trois niveaux d'engagement principaux. Les honoraires s'ajustent selon la fréquence des soumissions, le risque contractuel et les objectifs commerciaux.",
+      "Le forfait annuel minimal est fixé à 5 000 000 F CFA. Les honoraires sont ensuite ajustés selon la fréquence des soumissions, le niveau de risque contractuel et l'intensité de l'assistance attendue.",
     items: [
       {
-        name: "Veille et qualification",
-        level: "À partir de 350 000 F/an",
-        description: "Pour les entreprises qui veulent repérer les bons appels d'offres avant de mobiliser leurs équipes.",
-        features: ["Veille ciblée des appels d'offres", "Notation des opportunités gagnables", "Alerte et synthèse mensuelles"],
+        name: "Forfait annuel essentiel",
+        level: "À partir de 5 000 000 F CFA/an",
+        description: "Pour structurer la veille, qualifier les opportunités et cadrer les priorités de soumission sur l'année.",
+        features: ["Veille ciblée des appels d'offres", "Notation des opportunités gagnables", "Synthèse et recommandations mensuelles"],
       },
       {
         name: "Soumission accompagnée",
-        level: "À partir de 900 000 F/an",
+        level: "Forfait renforcé sur devis",
         description: "Pour les entreprises qui postulent régulièrement et veulent sécuriser le montage complet de leurs dossiers.",
-        features: ["Tout le niveau Veille", "Montage complet des dossiers", "Matrice de conformité par appel d'offres"],
+        features: ["Tout le niveau essentiel", "Montage complet des dossiers", "Matrice de conformité par appel d'offres"],
       },
       {
         name: "Gestion contractuelle",
@@ -142,27 +142,27 @@ const fallbackSite = {
     ],
   },
   results: {
-    title: "Des indicateurs concrets pour piloter la performance commerciale.",
+    title: "Ce que PROCUREX installe dans votre organisation.",
     copy:
-      "PROCUREX transforme la soumission en processus mesurable : conformité, taux de réussite, litiges et exécution contractuelle.",
+      "Le cabinet étant nouveau, la plateforme met en avant les livrables et la méthode portés par des experts ayant plus de 15 ans d'expertise en marchés publics, contrats et conformité.",
     items: [
       {
-        value: "x 2,4",
-        title: "Taux de réussite multiplié",
-        text: "Après la mise en place de la notation et de la matrice de conformité, sur douze mois de soumissions.",
-        context: "PME du BTP - 8 appels d'offres par an - Cotonou",
+        value: "+15 ans",
+        title: "Experts seniors mobilisables",
+        text: "Des profils expérimentés en commande publique, montage d'offres, ingénierie contractuelle, audit et suivi d'exécution.",
+        context: "Expertise des consultants et partenaires mobilisés",
       },
       {
-        value: "95%",
-        title: "Dossiers conformes au dépôt",
-        text: "Plus aucun rejet pour pièce manquante ni pour format non conforme sur l'exercice.",
-        context: "Fournisseur informatique - marchés institutionnels",
+        value: "1",
+        title: "Matrice de conformité par dossier",
+        text: "Chaque appel d'offres est lu exigence par exigence afin de réduire les oublis documentaires et les rejets de forme.",
+        context: "Méthode appliquée à chaque soumission accompagnée",
       },
       {
-        value: "0",
-        title: "Litige à l'exécution",
-        text: "Suivi contractuel structuré : avenants tracés, délais tenus, réserves levées dans les temps.",
-        context: "Prestataire logistique - Lomé et Abidjan",
+        value: "12 mois",
+        title: "Pilotage annuel structuré",
+        text: "Un tableau de bord permet de suivre les opportunités, les dépôts, les contrats obtenus, les risques et les actions correctives.",
+        context: "Forfait annuel et réunions de suivi",
       },
     ],
   },
@@ -177,7 +177,7 @@ const fallbackSite = {
       {
         question: "Comment PROCUREX fixe les honoraires annuels ?",
         answer:
-          "Les honoraires sont déterminés à partir de la charge prévisible, du volume annuel de soumissions, du niveau de complexité, du risque contractuel et du degré d'autonomie de l'entreprise.",
+          "Le forfait annuel minimal est de 5 000 000 F CFA. Le montant final est déterminé à partir de la charge prévisible, du volume annuel de soumissions, du niveau de complexité, du risque contractuel et du degré d'autonomie de l'entreprise.",
       },
       {
         question: "Le cabinet peut-il intervenir uniquement sur un dossier précis ?",
@@ -226,11 +226,11 @@ const fallbackResources = {
       action: "Télécharger",
     },
     {
-      title: "Pourquoi suivre le taux de succès des soumissions ?",
+      title: "Pourquoi suivre la performance des soumissions ?",
       type: "Conseil",
       date: "2026-06-25",
       summary:
-        "Un taux de succès suivi dans le temps permet de mesurer la qualité des dossiers et d'ajuster les priorités commerciales.",
+        "Un suivi régulier permet de mesurer la qualité des dossiers, les causes de rejet et les priorités commerciales à renforcer.",
       url: "#diagnostic",
       action: "Voir le diagnostic",
     },
@@ -593,18 +593,18 @@ function setupEstimator() {
       Number(risk.value) * 10 +
       Number(autonomy.value) * 7;
 
-    let pack = "Pack Veille";
-    let detail = "Surveillance ciblée et qualification mensuelle des opportunités.";
+    let pack = "Forfait annuel essentiel";
+    let detail = "Accompagnement annuel à partir de 5 000 000 F CFA, centré sur la veille, la qualification et le cadrage des priorités.";
 
     if (score >= 74) {
       pack = "Pack Premium annuel";
-      detail = "Accompagnement complet avec priorisation, reporting et suivi contractuel.";
+      detail = "Accompagnement complet sur devis, avec priorisation, reporting, soumissions et suivi contractuel.";
     } else if (score >= 52) {
-      pack = "Pack Croissance";
-      detail = "Soumissions régulières avec pilotage mensuel et appui technique renforcé.";
+      pack = "Soumission accompagnée renforcée";
+      detail = "Forfait renforcé sur devis, avec montage de dossiers, matrice de conformité et pilotage mensuel.";
     } else if (score >= 34) {
-      pack = "Pack Soumission";
-      detail = "Forfait annuel standard avec analyse DAO et contrôle qualité des dossiers.";
+      pack = "Forfait annuel standard";
+      detail = "Forfait annuel supérieur au minimum de 5 000 000 F CFA, avec analyse DAO et contrôle qualité des dossiers.";
     }
 
     if (Number(risk.value) === 2) {
