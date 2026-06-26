@@ -19,7 +19,7 @@ const fallbackSite = {
   proof: [
     { value: "+15 ans", label: "d'expertise cumulée des experts mobilisés" },
     { value: "3", label: "villes d'intervention : Cotonou, Lomé, Abidjan" },
-    { value: "5 M", label: "F CFA minimum pour un forfait annuel" },
+    { value: "3 axes", label: "veille, soumission et gestion contractuelle" },
     { value: "100%", label: "approche orientée conformité et suivi contractuel" },
   ],
   intro: {
@@ -69,7 +69,7 @@ const fallbackSite = {
       },
       {
         title: "Diagnostic et scoring",
-        text: "Évaluation du potentiel client pour déterminer la charge d'accompagnement et fixer des honoraires annuels justifiés.",
+        text: "Évaluation du potentiel client pour déterminer la charge d'accompagnement et calibrer le cadre d'intervention annuel.",
         items: ["Volume de dossiers", "Taux de succès", "Contentieux"],
       },
     ],
@@ -111,32 +111,32 @@ const fallbackSite = {
     ],
   },
   offers: {
-    title: "Des forfaits annuels à partir de 5 000 000 F CFA.",
+    title: "Des prestations annuelles adaptées à votre charge réelle.",
     copy:
-      "Le forfait annuel minimal est fixé à 5 000 000 F CFA. Les honoraires sont ensuite ajustés selon la fréquence des soumissions, le niveau de risque contractuel et l'intensité de l'assistance attendue.",
+      "Le périmètre d'intervention est défini après diagnostic selon la fréquence des soumissions, le niveau de risque contractuel et l'intensité de l'assistance attendue.",
     items: [
       {
-        name: "Forfait annuel essentiel",
-        level: "À partir de 5 000 000 F CFA/an",
+        name: "Veille et qualification",
+        level: "Cadrage stratégique",
         description: "Pour structurer la veille, qualifier les opportunités et cadrer les priorités de soumission sur l'année.",
         features: ["Veille ciblée des appels d'offres", "Notation des opportunités gagnables", "Synthèse et recommandations mensuelles"],
       },
       {
         name: "Soumission accompagnée",
-        level: "Forfait renforcé sur devis",
+        level: "Assistance dossier",
         description: "Pour les entreprises qui postulent régulièrement et veulent sécuriser le montage complet de leurs dossiers.",
         features: ["Tout le niveau essentiel", "Montage complet des dossiers", "Matrice de conformité par appel d'offres"],
       },
       {
         name: "Gestion contractuelle",
-        level: "Sur devis",
+        level: "Suivi d'exécution",
         description: "Pour les marchés remportés qui nécessitent un pilotage sérieux des délais, avenants, réserves et risques.",
         features: ["Pilotage des contrats remportés", "Avenants, délais et levée des réserves", "Tableau de bord contractuel"],
       },
       {
         name: "Diagnostic stratégique annuel",
-        level: "Sur mesure",
-        description: "Pour définir un forfait annuel vraiment adapté au chiffre d'affaires, au volume de dossiers et au risque client.",
+        level: "Pilotage annuel",
+        description: "Pour définir un cadre d'accompagnement adapté au chiffre d'affaires, au volume de dossiers et au risque client.",
         features: ["Scoring entreprise", "Plan annuel de soumission", "Réunions de performance"],
       },
     ],
@@ -144,25 +144,25 @@ const fallbackSite = {
   results: {
     title: "Ce que PROCUREX installe dans votre organisation.",
     copy:
-      "Le cabinet étant nouveau, la plateforme met en avant les livrables et la méthode portés par des experts ayant plus de 15 ans d'expertise en marchés publics, contrats et conformité.",
+      "Chaque mission s'appuie sur une méthodologie rigoureuse, une démarche analytique et l'expertise de consultants séniors afin de sécuriser vos marchés, renforcer votre conformité et améliorer durablement votre performance.",
     items: [
       {
-        value: "+15 ans",
-        title: "Experts seniors mobilisables",
-        text: "Des profils expérimentés en commande publique, montage d'offres, ingénierie contractuelle, audit et suivi d'exécution.",
-        context: "Expertise des consultants et partenaires mobilisés",
+        value: "01",
+        title: "Méthodologie rigoureuse",
+        text: "Un cadre d'intervention documenté, des points de contrôle et des validations à chaque étape du cycle marché.",
+        context: "Structurer les décisions et limiter les rejets",
       },
       {
-        value: "1",
-        title: "Matrice de conformité par dossier",
-        text: "Chaque appel d'offres est lu exigence par exigence afin de réduire les oublis documentaires et les rejets de forme.",
-        context: "Méthode appliquée à chaque soumission accompagnée",
+        value: "02",
+        title: "Démarche analytique",
+        text: "Analyse des exigences, des risques, des coûts, de la concurrence probable et de la capacité réelle de soumission.",
+        context: "Prioriser les dossiers à fort potentiel",
       },
       {
-        value: "12 mois",
-        title: "Pilotage annuel structuré",
-        text: "Un tableau de bord permet de suivre les opportunités, les dépôts, les contrats obtenus, les risques et les actions correctives.",
-        context: "Forfait annuel et réunions de suivi",
+        value: "03",
+        title: "Expertise senior",
+        text: "Des consultants expérimentés mobilisent plus de 15 ans d'expertise pour sécuriser les offres, contrats et échanges institutionnels.",
+        context: "Renforcer conformité et performance durable",
       },
     ],
   },
@@ -175,9 +175,9 @@ const fallbackSite = {
     title: "Clarifier le cadre avant de contractualiser.",
     items: [
       {
-        question: "Comment PROCUREX fixe les honoraires annuels ?",
+        question: "Comment PROCUREX définit son cadre d'intervention annuel ?",
         answer:
-          "Le forfait annuel minimal est de 5 000 000 F CFA. Le montant final est déterminé à partir de la charge prévisible, du volume annuel de soumissions, du niveau de complexité, du risque contractuel et du degré d'autonomie de l'entreprise.",
+          "Le cadre d'intervention est défini selon la charge prévisible, le volume annuel de soumissions, le niveau de complexité, le risque contractuel et le degré d'autonomie de l'entreprise.",
       },
       {
         question: "Le cabinet peut-il intervenir uniquement sur un dossier précis ?",
@@ -239,7 +239,7 @@ const fallbackResources = {
       type: "Veille",
       date: "2026-06-25",
       summary:
-        "Contentieux, pénalités, réserves et retards de pièces doivent être intégrés dans le forfait annuel.",
+        "Contentieux, pénalités, réserves et retards de pièces doivent être intégrés dans l'analyse annuelle.",
       url: "#contact",
       action: "Demander une analyse",
     },
@@ -553,23 +553,70 @@ function setupNavigation() {
   const header = query("[data-header]");
   const nav = query("[data-nav]");
   const navToggle = query("[data-nav-toggle]");
+  const navLinks = nav ? Array.from(nav.querySelectorAll('a[href^="#"]')) : [];
+  const sectionLinks = navLinks
+    .map((link) => {
+      const id = decodeURIComponent(link.hash.slice(1));
+      return { link, section: document.getElementById(id) };
+    })
+    .filter((item) => item.section);
 
   function updateHeader() {
     header?.classList.toggle("is-scrolled", window.scrollY > 24);
   }
 
-  window.addEventListener("scroll", updateHeader, { passive: true });
-  updateHeader();
+  function setActiveLink() {
+    if (!sectionLinks.length) return;
+
+    const offset = (header?.offsetHeight || 0) + 96;
+    let active = sectionLinks[0];
+
+    sectionLinks.forEach((item) => {
+      if (item.section.getBoundingClientRect().top - offset <= 0) {
+        active = item;
+      }
+    });
+
+    navLinks.forEach((link) => {
+      const isActive = link === active.link;
+      link.classList.toggle("is-active", isActive);
+      if (isActive) {
+        link.setAttribute("aria-current", "page");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  let ticking = false;
+
+  function updateNavigation() {
+    updateHeader();
+
+    if (!ticking) {
+      window.requestAnimationFrame(() => {
+        setActiveLink();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+
+  window.addEventListener("scroll", updateNavigation, { passive: true });
+  window.addEventListener("resize", setActiveLink);
+  window.addEventListener("hashchange", setActiveLink);
+  updateNavigation();
 
   navToggle?.addEventListener("click", () => {
     const isOpen = nav?.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(Boolean(isOpen)));
   });
 
-  nav?.querySelectorAll("a").forEach((link) => {
+  navLinks.forEach((link) => {
     link.addEventListener("click", () => {
       nav.classList.remove("is-open");
       navToggle?.setAttribute("aria-expanded", "false");
+      window.setTimeout(setActiveLink, 250);
     });
   });
 }
@@ -585,7 +632,7 @@ function setupEstimator() {
   const volumeOutput = estimator.querySelector("[data-volume-output]");
   const result = estimator.querySelector("[data-result]");
 
-  function computePack() {
+  function computeRecommendation() {
     const dossierCount = Number(volume.value);
     const score =
       dossierCount * 1.8 +
@@ -593,36 +640,36 @@ function setupEstimator() {
       Number(risk.value) * 10 +
       Number(autonomy.value) * 7;
 
-    let pack = "Forfait annuel essentiel";
-    let detail = "Accompagnement annuel à partir de 5 000 000 F CFA, centré sur la veille, la qualification et le cadrage des priorités.";
+    let recommendation = "Accompagnement essentiel";
+    let detail = "Veille ciblée, qualification des opportunités et cadrage des priorités de soumission.";
 
     if (score >= 74) {
-      pack = "Pack Premium annuel";
-      detail = "Accompagnement complet sur devis, avec priorisation, reporting, soumissions et suivi contractuel.";
+      recommendation = "Accompagnement complet";
+      detail = "Priorisation stratégique, montage des soumissions, reporting et suivi contractuel renforcé.";
     } else if (score >= 52) {
-      pack = "Soumission accompagnée renforcée";
-      detail = "Forfait renforcé sur devis, avec montage de dossiers, matrice de conformité et pilotage mensuel.";
+      recommendation = "Soumission accompagnée renforcée";
+      detail = "Montage de dossiers, matrice de conformité et pilotage mensuel des opportunités.";
     } else if (score >= 34) {
-      pack = "Forfait annuel standard";
-      detail = "Forfait annuel supérieur au minimum de 5 000 000 F CFA, avec analyse DAO et contrôle qualité des dossiers.";
+      recommendation = "Accompagnement standard";
+      detail = "Analyse DAO, contrôle qualité des pièces et appui à la préparation des dossiers.";
     }
 
     if (Number(risk.value) === 2) {
-      detail += " Prévoir une majoration risque et des conditions contractuelles strictes.";
+      detail += " Prévoir un suivi renforcé des risques et des conditions contractuelles.";
     }
 
     volumeOutput.textContent = dossierCount;
     result.innerHTML = `
-      <span>Pack recommandé</span>
-      <strong>${pack}</strong>
+      <span>Niveau recommandé</span>
+      <strong>${recommendation}</strong>
       <small>${detail}</small>
     `;
   }
 
   [volume, complexity, risk, autonomy].forEach((field) => {
-    field.addEventListener("input", computePack);
+    field.addEventListener("input", computeRecommendation);
   });
-  computePack();
+  computeRecommendation();
 }
 
 function encodeFormData(form) {
